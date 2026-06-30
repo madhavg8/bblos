@@ -1,0 +1,36 @@
+/* ============================================
+ * Global Styles for the AI Chat Popup
+ * ============================================
+ * 
+ * Tailwind CSS base imports + custom overrides
+ * for the extension popup window (400x600px).
+ */
+
+/* Tailwind CSS base layers */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base styles for the popup body */
+@layer base {
+  body {
+    @apply bg-chat-bg text-gray-100 font-sans;
+  }
+}
+
+/* Custom scrollbar styling for the chat area */
+@layer utilities {
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background-color: rgba(255, 255, 255, 0.15);
+    border-radius: 3px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(255, 255, 255, 0.25);
+  }
+}
